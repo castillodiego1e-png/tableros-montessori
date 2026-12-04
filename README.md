@@ -15,7 +15,7 @@ Sitio web del emprendimiento de tableros Montessori y juegos recreativos pedagó
 
 El sitio se publica con GitHub Pages desde la rama `main`:
 
-https://castillodiego1e-png.github.io/juegos-recreativos-creatividad-pedagogica/
+https://castillodiego1e-png.github.io/tableros-montessori/
 
 ## Contacto
 
